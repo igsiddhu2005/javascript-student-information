@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Information System</title>
+    
+</head>
+
+<body>
+
+    <h1>Student Information System</h1>
+
+    <form>
+
+        <h2>Student Details</h2>
+
+        <label for="name">Name:</label>
+        <input type="text" id="name" placeholder="Enter your name">
+
+        <br><br>
+
+        <label for="age">Age:</label>
+        <input type="number" id="age" placeholder="Enter your age">
+
+        <br><br>
+
+        <label for="branch">Branch:</label>
+        <input type="text" id="branch" placeholder="Enter your branch">
+
+        <br><br>
+
+        <label for="college">College:</label>
+        <input type="text" id="college" placeholder="Enter your college">
+
+        <h2>Marks</h2>
+
+        <label for="subject1">Subject 1:</label>
+        <input type="number" id="subject1" placeholder="Enter marks">
+
+        <br><br>
+
+        <label for="subject2">Subject 2:</label>
+        <input type="number" id="subject2" placeholder="Enter marks">
+
+        <br><br>
+
+        <label for="subject3">Subject 3:</label>
+        <input type="number" id="subject3" placeholder="Enter marks">
+
+        <br><br>
+
+        <label for="subject4">Subject 4:</label>
+        <input type="number" id="subject4" placeholder="Enter marks">
+
+        <br><br>
+
+        <label for="subject5">Subject 5:</label>
+        <input type="number" id="subject5" placeholder="Enter marks">
+
+        <br><br>
+
+        <button type="button" id="calculateBtn">
+            Calculate Result
+        </button>
+
+    </form>
+
+    <hr>
+
+    <h2>Student Result</h2>
+
+    <div id="result">
+
+        <p>Name: <span id="resultName"></span></p>
+
+        <p>Age: <span id="resultAge"></span></p>
+
+        <p>Branch: <span id="resultBranch"></span></p>
+
+        <p>College: <span id="resultCollege"></span></p>
+
+        <p>Total Marks: <span id="totalMarks"></span></p>
+
+        <p>Percentage: <span id="percentage"></span></p>
+
+        <p>Result: <span id="passFail"></span></p>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
